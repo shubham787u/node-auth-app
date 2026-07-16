@@ -8,7 +8,6 @@ const Login = () => {
 
   const handleEmail = (e) => setEmail(e.target.value);
   const handlePassword = (e) => setPassword(e.target.value);
-
   const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
